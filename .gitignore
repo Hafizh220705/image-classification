@@ -1,0 +1,79 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+tfjs_env/
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Test / type cache
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python compiled
+*.pyc
+
+# Packaging
+*.egg
+
+# TensorFlow / Keras / ML artifacts
+# Keras models
+*.keras
+*.h5
+
+# SavedModel directories and files
+saved_model/
+**/saved_model/
+saved_model.pb
+fingerprint.pb
+*.pb
+variables/
+**/variables/
+variables.data-*
+variables.index
+
+# Checkpoints and TensorFlow artifacts
+checkpoint
+checkpoint_*
+events.out.tfevents*
+
+# TFLite
+*.tflite
+tflite/
+
+# TFJS
+tfjs_model/
+tfjs_model/**
+model.json
+
+# Project-specific large files
+best_model.keras
+
+# Other
+.env
+*.sqlite3
+pip-log.txt
